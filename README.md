@@ -8,7 +8,7 @@
 
 請點擊下方按鈕前往發行頁面，下載最新版本的 `.zip` 壓縮包，解壓後點擊 `ba_.exe` 即可直接執行：
 
-[![Download](https://github.com/acoladog/win32-clipboard-manager/releases/tag/v1.0.0)
+[![Download](https://github.com/acoladog/win32-clipboard-manager/releases/tag/v1.0.0)]
 
 *提示：下載解壓後，請確保 `ba_.exe` 與 `assests` 資料夾放在同一個目錄下，否則介面圖標將無法正常顯示。*
 
