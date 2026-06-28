@@ -6,11 +6,11 @@
 
 ## 軟體下載
 
-請點擊下方按鈕前往發行頁面，下載最新版本的 `.zip` 壓縮包，解壓後點擊 `ba_.exe` 即可直接執行：
+請點擊下方按鈕前往發行頁面，下載最新版本的 `.zip` 壓縮包，解壓後點擊 `ClipboardManager.exe` 即可直接執行：
 
 [![Download](https://img.shields.io/badge/Download-最新穩定版--green?style=for-the-badge&logo=windows)](https://github.com/acoladog/win32-clipboard-manager/releases)
 
-*提示：下載解壓後，請確保 `ba_.exe` 與 `assests` 資料夾放在同一個目錄下，否則介面圖標將無法正常顯示。*
+*提示：下載解壓後，請確保 `ClipboardManager.exe` 與 `assests` 資料夾放在同一個目錄下，否則介面圖標將無法正常顯示。*
 
 ---
 
@@ -40,7 +40,7 @@
 
 ---
 
-## 🛡️ 安全性與隱私聲明
+## 安全性與隱私聲明
 
 本軟體為純本機單機版工具，**完全不連接網路**，所有的剪貼簿歷史紀錄與設定檔皆安全地儲存於你電腦中的 `assests` 與 `saving` 資料夾內，絕不外洩任何隱私，請安心使用。
 
